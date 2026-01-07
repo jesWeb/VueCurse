@@ -4,6 +4,7 @@
 import { computed, reactive, ref } from 'vue';
 import Eventos from './Eventos.vue';
 import AlertComponent from './AlertComponent.vue';
+import OneComponent from './OneComponent.vue';
 
 
 //  const msg = 'hola mundo';
@@ -153,18 +154,18 @@ const pinta = ref(false);
 <template>
   <Eventos />
 
+  <OneComponent />
 
-
-  <AlertComponent type="info" >
-    <!-- nota  el slot principal va hacer todo aquello que coloquemos entre la etiqueta de apertuara
+  <!-- <AlertComponent type="info" >
+    nota  el slot principal va hacer todo aquello que coloquemos entre la etiqueta de apertuara
     y no cobnnsidera los slots con nombres ya que son secundario 
     y l OTRA aintaCCIOS ES #nobreslot
-    -->
+   
     <template v-slot:title>
       Info alert *w*
     </template>
-   Hola desde una alerta
-  </AlertComponent>
+Hola desde una alerta
+</AlertComponent> -->
 
 
 
