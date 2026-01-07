@@ -152,7 +152,7 @@ const pinta = ref(false);
 
 
 <template>
-  <Eventos />
+  <!-- <Eventos /> -->
 
   <OneComponent />
 
